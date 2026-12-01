@@ -6,7 +6,7 @@
   "main": "./src/index.js",
   "types": "./types/index.d.ts",
   "bin": {
-    "zawit": "./bin/zawit.js"
+    "zawit": "bin/zawit.js"
   },
   "exports": {
     ".": {
@@ -35,7 +35,7 @@
   "author": "kacalayar <kacalayar64@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kacalayar/Zawit-Framework.git"
+    "url": "git+https://github.com/kacalayar/Zawit-Framework.git"
   },
   "bugs": {
     "url": "https://github.com/kacalayar/Zawit-Framework/issues"
