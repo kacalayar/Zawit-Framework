@@ -1,0 +1,56 @@
+{
+  "name": "zawit",
+  "version": "0.1.0",
+  "description": "Lightweight, zero-dependency, security-hardened & SEO-ready JavaScript web framework with npm/Express compatibility and Next.js-style CLI.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "bin": {
+    "zawit": "./bin/zawit.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./router": "./src/core/router.js",
+    "./middleware": "./src/middleware/index.js",
+    "./seo": "./src/seo/index.js",
+    "./adapters/express": "./src/adapters/express.js",
+    "./adapters/node": "./src/adapters/node.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.11.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "kacalayar <kacalayar64@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kacalayar/Zawit-Framework.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kacalayar/Zawit-Framework/issues"
+  },
+  "homepage": "https://github.com/kacalayar/Zawit-Framework#readme",
+  "keywords": [
+    "framework",
+    "web",
+    "api",
+    "http",
+    "router",
+    "middleware",
+    "seo",
+    "zero-dependency",
+    "esm"
+  ],
+  "license": "MIT"
+}
