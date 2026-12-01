@@ -91,6 +91,7 @@ Zawit exposes modular subpath imports so you only load what you need:
 - [Routing & Middleware](docs/routing-and-middleware.md) — Programmatic routes, groups, file-based `routes/`, onion middleware
 - [Integrating npm Packages](docs/npm-integration.md) — Using `zod`, `prisma`, `drizzle-orm`, and Express middlewares via `adaptExpress()`
 - [SEO & Security](docs/seo-and-security.md) — Meta tags, JSON-LD, sitemaps, CORS, static serving, and error handling
+- [LLM & Contributor Architecture Guide](LLM.md) — Map for AI coding agents and contributors
 
 ## Examples
 
